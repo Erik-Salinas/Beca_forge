@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulariode de registro</title>
+</head>
+
+<body>
+    <main>
+        <form>
+            <h1>!Regístrate y únete a la comunidad! </h1>
+            <div>
+                <label>Nombre</label>
+                <input type="text" name="nombre">
+            </div>
+            <br>
+            <div>
+                <label>Apellido</label>
+                <input type="text" name="apellido" placeholder="">
+            </div>
+            <br>
+            <div>
+                <label>Correo Electronico</label>
+                <input type="email" name="correo">
+            </div>
+            <br>
+            <div>
+                <label>Contraseña</label>
+                <input type="password" name="clave">
+            </div>
+            <br>
+            <div>
+                <label>Confirmar contraseña</label>
+                <input type="password" name="confirmar_clave">
+            </div>
+            <br>
+            <div>
+                <label>Fecha de Nacimiento</label>
+                <input type="date" name="fecha_nacimiento">
+            </div>
+            <br>
+            <div>
+                <label>Género:</label>
+                <input type="radio" name="genero">
+                <label>Masculino:</label>
+                <input type="radio" name="masculino">
+                <label>Femenino:</label>
+                <input type="radio" name="femenino">
+                <label>Prefiero no decir:</label>
+                <input type="radio" name="prefiero_no_decir">
+            </div>
+            <br>
+            <div>
+                <input type="checkbox" name="terminos">
+                <label>Suscribete a nuestro boletín de noticias</label>
+            </div>
+            <br>
+            <div>
+                <label>Una descripción de mi mismo:</label>
+                <br>
+                <textarea name="text" id="text" rows="10" cols="40"></textarea>
+            </div>
+            <br>
+            <div>
+                <label>Selecciona tus intereses:</label>
+                <br>
+                <select name="opciones" id="opciones" size="4">
+                    <option value="musica">Música</option>
+                    <option value="deporte">Deportes</option>
+                    <option value="viajes">Viajes</option>
+                    <option value="tecnologias">Tecnologias</option>
+                </select>
+            </div>
+            <br>
+            <div>
+                <input type="submit" value="¡Registrarse!">
+            </div>
+        </form>
+    </main>
+</body>
+
+</html>
